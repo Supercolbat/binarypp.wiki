@@ -1,4 +1,3 @@
-# Coding Style
 Programming in Binary++ can be made much easier by following this style. Since Binary++ ignores everything but sequences of eight 1s and 0s, you can type whatever you want in the file without affecting the actual code.
 
 
@@ -55,6 +54,8 @@ The 0th memory address is reserved in Binary++.
 
 ### Add comments!
 Nothing is more useful in understanding your code than adding comments. It's inevitable. At one point you simply have to do it. Although any method works, my personal preference is to use double semicolons (`;;`) followed by the comment. At the beginning of the program, I decribe what the program does and wrap it with double semicolons.
+
+
 
 Depending on the complexity of the program, I either align the comments to the start of the line or to match the mnemonics.
 ```
