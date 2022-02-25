@@ -1,5 +1,6 @@
-# Snippets
-Snippets of very important concepts in Binary++.
+Binary++ might not be the most easy to use language at first, so here are a few snippets of very important concepts in Binary++ such as if statements and loops.
+
+More snippets will be added over time.
 
 ## If statement
 This program checks if the value on the top of the stack is even. If it is, it will print "Even". Otherwise, it will print "Odd".
@@ -34,7 +35,7 @@ Notes:
 TBA
 
 
-# For loops
+## For loops
 This program prints all the characters in ASCII.
 ```
 [RESERVED, FOR_LOOP, i]
@@ -73,7 +74,7 @@ In this case, using the memory can be completely replaced with just the stack, b
 Actually, this code is very inefficient, but it is purposely that way for readability reasons.
 
 
-### Functions
+## Functions
 Yes
 ```
 ;; Function concept in Binary++ ;;
