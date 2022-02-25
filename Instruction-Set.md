@@ -1,5 +1,3 @@
-# Instruction Set
-
 > Note: Binary++ is in early development and these codes will likely change at least once.
 
 ## Prefixes
