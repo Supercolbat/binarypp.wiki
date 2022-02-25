@@ -11,6 +11,13 @@ Trust me, reading your code will make much more sense by doing this. You can fin
 00001010 00000000    WRITE_TO 0
 ```
 
+### Alternative: Write in mnemonics first
+I personally do this. Planning out your code is much easier by first writing it in mnemonics. After you write it, you can match up the instructions and arguments like in the example above.
+```
+PUSH_STRING_STACK "Hello, world\0"
+WRITE_TO 0
+```
+
 
 ### Show the indent level
 Whenever you begin a loop or have code in an if statement, increment the indentation of the mnemonics and add a pipe (`|`) to display that. To display else statements, indent but don't use characters.
