@@ -51,7 +51,8 @@ The instructions are categorized by their function. Instructions in the same cat
 | GREATER_THAN        | 11100100 | Stack (2) | Pushes TOS1 > TOS2 to stack. |
 | GREATER_EQUAL_THAN  | 11100110 | Stack (2) | Pushes TOS1 >= TOS2 to stack. |
 | IF_RUN_NEXT         | 10100000 | 1 + Stack (1) | Runs the n number of instructions if the top-of-stack value is True. Otherwise, they are skipped. |
-| SKIP_NEXT           | 10100001 | 1         | Skips n number of instructions.
+| SKIP_NEXT           | 10100001 | 1         | Skips n number of instructions. |
+| GO_BACK             | 10100010 | 1         | Goes back n number of instructions. |
 | FORWARD_ARGS        | 10010000 | 1 + Stack (n) | Passes the n amount of arguments from stack to the next instruction where n is the passed argument. |
 | ROT_TWO             | 10010001 | Stack (2) | Reverses the positions of the top two stack values. |
 
