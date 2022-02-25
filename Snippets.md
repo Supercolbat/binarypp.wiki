@@ -105,3 +105,7 @@ Yes
 10000001            BINARY_ADD
 00001010 00000000   WRITE_TO 0
 ```
+
+Notes:
+
+Doing `GOTO_MARKER 0` will return back to the previous `GOTO_MARKER` call.
