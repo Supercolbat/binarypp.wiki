@@ -44,7 +44,7 @@ The instructions are categorized by their function. Instructions in the same cat
 | BINARY_NOT          | 11000100 | Stack (2) | Pushes ! TOS to stack. |
 | BINARY_LEFT_SHIFT   | 11001000 | Stack (2) | Pushes TOS1 << TOS2 to stack. |
 | BINARY_RIGHT_SHIFT  | 11001001 | Stack (2) | Pushes TOS1 >> TOS2 to stack. |
-| EQUALS_TO           | 01100001 | Stack (2) | Pushes TOS1 = TOS2 to stack. |
+| EQUALS_TO           | 11100001 | Stack (2) | Pushes TOS1 = TOS2 to stack. |
 | NOT_EQUAL_TO        | 11100000 | Stack (2) | Pushes TOS1 != TOS2 to stack. |
 | LESS_THAN           | 11100010 | Stack (2) | Pushes TOS1 < TOS2 to stack. |
 | LESS_EQUAL_THAN     | 11100011 | Stack (2) | Pushes TOS1 <= TOS2 to stack. |
