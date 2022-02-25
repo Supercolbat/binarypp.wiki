@@ -2,6 +2,6 @@
 
 Welcome to the Binary++ wiki, a place where you can learn all you need to know about Binary++!
 
-Keep in mind that Binary++ is still not a mature project and code written in one version might not work in the next (although unlikely).
+Keep in mind that Binary++ is still not a mature project and things here are likely to change *at least once*.
 
-A page explaining each instruction in Binary++ is coming soon...
+Feel free to look around!
