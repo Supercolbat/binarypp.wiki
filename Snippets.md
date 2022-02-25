@@ -1,6 +1,5 @@
 # Snippets
-
-Will include snippets of commonly used code.
+Snippets of very important concepts in Binary++.
 
 ## If statement
 This program checks if the value on the top of the stack is even. If it is, it will print "Even". Otherwise, it will print "Odd".
