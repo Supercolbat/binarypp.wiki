@@ -29,7 +29,8 @@ The instructions are categorized by their function. Instructions in the same cat
 | WRITE_TO            | 00001010 | 1         | Writes the top-of-stack value to a stream. 0 = STDOUT; other reads from a stream in a memory address. |
 | OPEN_FILE           | 00001100 | 1 + Stack (1) | Opens a file from a path (top-of-stack) with specified mode. |
 | MAKE_MARKER         | 00001110 | 1         | Makes a marker at the current position and writes it the a memory address. |
-| GOTO_MARKER         | 00001111 | 1         | Goes to a marker. || BINARY_ADD          | 10000001 | Stack (2) | Pushes TOS1 + TOS2 to stack. |
+| GOTO_MARKER         | 00001111 | 1         | Goes to a marker. 0 as argument returns to the position fo the last GOTO_MARKER call. |
+| BINARY_ADD          | 10000001 | Stack (2) | Pushes TOS1 + TOS2 to stack. |
 | BINARY_SUBTRACT     | 10000010 | Stack (2) | Pushes TOS1 - TOS2 to stack. |
 | BINARY_MULTIPLY     | 10000101 | Stack (2) | Pushes TOS1 * TOS2 to stack. |
 | BINARY_POWER        | 10000110 | Stack (2) | Pushes TOS1 ** TOS2 to stack. |
@@ -53,6 +54,8 @@ The instructions are categorized by their function. Instructions in the same cat
 | GO_BACK             | 10100010 | 1         | Goes back n number of instructions. |
 | FORWARD_ARGS        | 10010000 | 1 + Stack (n) | Passes the n amount of arguments from stack to the next instruction where n is the passed argument. |
 | ROT_TWO             | 10010001 | Stack (2) | Reverses the positions of the top two stack values. |
+
+The argument `00000000` is used for special functionality in some instructions. In turn, the 0th memory address cannot be used.
 
 ## File modes (WIP)
 | Code     | Type | Description |
