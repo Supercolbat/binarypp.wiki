@@ -13,3 +13,8 @@ To use Binary++, you call it with the following syntax.
 ```sh
 python3 -m binarypp
 ```
+
+## Writing code
+To begin, you'll likely want to start by using the interpreter to run your code. All you need to do is add `00000000` to the start of your file and the tool should automatically detect that you want to run non-compiled code.
+
+**TBA**
