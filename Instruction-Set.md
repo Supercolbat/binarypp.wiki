@@ -54,6 +54,10 @@ The instructions are categorized by their function. Instructions in the same cat
 | GO_BACK             | 10100010 | 1         | Goes back n number of instructions. |
 | FORWARD_ARGS        | 10010000 | 1 + Stack (n) | Passes the n amount of arguments from stack to the next instruction where n is the passed argument. |
 | ROT_TWO             | 10010001 | Stack (2) | Reverses the positions of the top two stack values. |
+| ROT_THREE           | 10010010 | Stack (3) | Shifts the third and second stack values up one and moves the first one down to the third position. a, b, c -> c, a, b |
+| IMPORT_MODULE       | 11110000 | 1 + Stack (1) | Imports a module from a path (stack) into a frame (arg). |
+| PUSH_STACK_MODULE   | 11110001 | 2         | Pushes a value from memory in a module to stack. |
+| GOTO_MODULE         | 11111000 | 2         | Goes to a marker in a module. |
 
 The argument `00000000` is used for special functionality in some instructions. In turn, the 0th memory address cannot be used.
 
