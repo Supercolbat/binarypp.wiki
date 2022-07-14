@@ -20,7 +20,7 @@ The instructions are categorized by their function. Instructions in the same cat
 | POP_STACK           | 00000001 | Stack (1)     | Removes the value at the top of the stack. |
 | PUSH_STACK          | 00000100 | 1         | Pushes a value to the stack |
 | PUSH_STRING_STACK   | 00000101 | ...       | Joins the following arguments as a string until a null-terminator is reached. |
-| PUSH_LONG_STACK     | 00000110 | ...       | Joins the following arguments into one number until a null-terminator is reached. |
+| PUSH_LONG_STACK     | 00000110 | ...       | Pushes all codes as a one binary number until a null-terminator is reached. |
 | LOAD_MEMORY         | 00000010 | 1         | Loads the value at a memory address. |
 | STORE_MEMORY        | 00000011 | 1 + Stack (1) | Stores the top-of-stack value to a memory address. |
 | DUP_TOP             | 00000111 | None      | Duplicates the top-of-stack value. |
